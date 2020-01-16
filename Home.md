@@ -16,3 +16,7 @@ Coremark can be instrumented thanks to -finstrument-functions option. To enable 
 make PORT_DIR=k1c ITERATIONS=1 PORT_CC=k1-cos-gcc ENABLE_TRACE=1
 ```
 `PORT_CC` allows to set the compiler to use to build the benchs (`k1-cos-gcc` by default). `ENABLE_TRACE=1` allows to instrument the benchs with the `-finstrument-functions` facility (see `k1c/trace.c`).
+
+## Run on Kalray's Coolidge simulator
+
+Add the following flag to make to run coremark on simulator: `ENABLE_SIMULATOR=1`.
